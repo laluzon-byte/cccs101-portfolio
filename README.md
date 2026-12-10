@@ -18,6 +18,9 @@ It showcases my personal background, academic projects, understanding of computi
 - HTML5
 - CSS3
 - Visual Studio Code
+- Git
+- GitHub
+- GitHub Pages
 
 ## Project Structure
 ```text
@@ -37,3 +40,6 @@ cccs101-portfolio/
 
 ## Author
 Lara Luzon
+
+## Repository
+GitHub: https://github.com/laluzon-byte/cccs101-portfolio
