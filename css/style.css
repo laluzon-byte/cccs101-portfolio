@@ -440,6 +440,7 @@ footer p {
     border-radius: 20px;
     border: 1px solid #EFE6E4;
     box-shadow: 0 5px 18px rgba(18, 59, 28, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .feature-card span {
@@ -900,4 +901,23 @@ select:focus-visible {
     justify-self: center;
     width: 100%;
     max-width: 640px;
+}
+
+/* CARD HOVER ANIMATION */
+
+.feature-card:hover {
+    transform: scale(1.04);
+    box-shadow: 0 12px 25px rgba(18, 59, 28, 0.12);
+}
+
+/* Respect reduced motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+    .feature-card {
+        transition: none;
+    }
+
+    .feature-card:hover {
+        transform: none;
+    }
 }
