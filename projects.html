@@ -41,128 +41,624 @@
             </p>
         </section>
 
-        <!-- CATEGORY ONE -->
-        <section>
+
+        <!-- SECTION 01: COMPUTATIONAL THINKING -->
+        <section id="computational-thinking">
+
             <p class="eyebrow">CATEGORY 01</p>
             <h2>Computational Thinking</h2>
 
-            <div class="project-grid">
+            <p>
+                These artifacts showcase how I used decomposition,
+                pattern identification, data representation, and
+                algorithm design to understand and solve problems.
+            </p>
 
-                <article class="project-card">
-                    <span class="artifact-number">01</span>
-                    <h3>[Artifact Title]</h3>
-                    <p>
-                        <strong>Context:</strong>
-                        [Explain the activity and its requirements.]
-                    </p>
-                    <p>
-                        <strong>Learning:</strong>
-                        [Describe what you learned.]
-                    </p>
-                </article>
 
-                <article class="project-card">
-                    <span class="artifact-number">02</span>
-                    <h3>[Artifact Title]</h3>
-                    <p>
-                        <strong>Context:</strong>
-                        [Explain the activity and its requirements.]
-                    </p>
-                    <p>
-                        <strong>Learning:</strong>
-                        [Describe what you learned.]
-                    </p>
-                </article>
+            <!-- PROJECT 1 -->
+            <div class="project-category">
 
+                <h3>Municipal Smart Water Tariff Billing System</h3>
+
+                <div class="project-grid">
+
+                    <!-- ARTIFACT 01 -->
+                    <article class="project-card">
+                        <span class="artifact-number">01</span>
+                        <h3>Pillar Analysis</h3>
+
+                        <p>
+                            <strong>Context:</strong>
+                            This activity focused on designing a billing
+                            system that calculates a customer's monthly
+                            water bill based on water consumption and
+                            senior citizen eligibility.
+                        </p>
+
+                        <p><strong>Decomposition:</strong></p>
+
+                        <ul>
+                            <li>Read water consumption and senior citizen status.</li>
+                            <li>Determine the fixed base fee.</li>
+                            <li>Calculate charges based on consumption levels.</li>
+                            <li>Check eligibility for the 5% senior citizen discount.</li>
+                            <li>Add the environmental and maintenance surcharge.</li>
+                        </ul>
+
+                        <p>
+                            <strong>Pattern Identification:</strong>
+                            The system follows a tiered consumption pattern,
+                            a conditional discount pattern, and a billing
+                            sequence of calculating charges, applying
+                            discounts, and adding the surcharge.
+                        </p>
+
+                        <p>
+                            <strong>Learning:</strong>
+                            I learned how to divide a billing problem into
+                            smaller tasks, identify repeated conditions,
+                            and determine the information and variables
+                            needed for a solution.
+                        </p>
+                    </article>
+
+
+                    <!-- ARTIFACT 02 -->
+                    <article class="project-card">
+                        <span class="artifact-number">02</span>
+                        <h3>Algorithm Design & Testing</h3>
+
+                        <p>
+                            <strong>Context:</strong>
+                            I created a pseudocode and flowchart to
+                            represent the billing process, then used
+                            trace tables to follow the calculations
+                            for different customer inputs.
+                        </p>
+
+                        <p><strong>Standard Pseudocode:</strong></p>
+
+                        <pre><code>BEGIN MunicipalWaterBilling
+
+SET BASE_FEE = 120.00
+SET SURCHARGE = 35.00
+
+INPUT water_consumption
+INPUT is_senior
+
+IF water_consumption &lt;= 10 THEN
+    SET volumetric_charge = 0.00
+ELSE
+    IF water_consumption &lt;= 20 THEN
+        SET volumetric_charge =
+            (water_consumption - 10) * 18.50
+    ELSE IF water_consumption &lt;= 35 THEN
+        SET volumetric_charge =
+            (10 * 18.50) +
+            ((water_consumption - 20) * 24.00)
+    ELSE
+        SET volumetric_charge =
+            (10 * 18.50) +
+            ((15 * 24.00) + (water_consumption - 35))
+    ENDIF
+ENDIF
+
+SET sub_total = BASE_FEE + volumetric_charge
+
+IF is_senior = TRUE THEN
+    SET discount = sub_total * 0.05
+ELSE
+    SET discount = 0.00
+ENDIF
+
+SET total_bill = (sub_total - discount) + SURCHARGE
+
+PRINT "Amount Due: Php ", total_bill
+
+END</code></pre>
+
+                        <figure>
+                            <img
+                                src="assets/images/water-billing-flowchart.png"
+                                alt="Flowchart for the Municipal Smart Water Tariff Billing System"
+                            >
+                            <figcaption>
+                                Flowchart showing the billing decisions
+                                and final bill calculation.
+                            </figcaption>
+                        </figure>
+
+                        <p>
+                            <strong>Testing:</strong>
+                            The trace tables tested three examples:
+                            8 m³ without a senior discount, 28 m³ with a
+                            senior discount, and 42 m³ without a senior
+                            discount.
+                        </p>
+
+                        <p>
+                            <strong>Learning:</strong>
+                            I learned how to translate conditions into
+                            pseudocode, represent decision-making through
+                            a flowchart, and trace how variable values
+                            change during execution.
+                        </p>
+                    </article>
+
+                </div>
             </div>
+
+
+            <!-- PROJECT 2 -->
+            <div class="project-category">
+
+                <h3>CSPC Academic Standing & Latin Honors Eligibility Checker</h3>
+
+                <div class="project-grid">
+
+                    <!-- ARTIFACT 03 -->
+                    <article class="project-card">
+                        <span class="artifact-number">03</span>
+                        <h3>Pillar Analysis</h3>
+
+                        <p>
+                            <strong>Context:</strong>
+                            This activity involved creating a checker
+                            that evaluates a student's academic standing
+                            and eligibility for Latin Honors using their
+                            GWA, failing grades, and disciplinary record.
+                        </p>
+
+                        <p><strong>Decomposition:</strong></p>
+
+                        <ul>
+                            <li>Read the student's name and academic information.</li>
+                            <li>Check the number of failing grades and GWA.</li>
+                            <li>Evaluate whether the student has a disciplinary violation.</li>
+                            <li>Determine eligibility for Latin Honors.</li>
+                            <li>Assign the appropriate academic standing.</li>
+                        </ul>
+
+                        <p>
+                            <strong>Pattern Identification:</strong>
+                            The system uses a GWA-based classification
+                            pattern and conditional checks for failing
+                            grades and disciplinary violations.
+                        </p>
+
+                        <p>
+                            <strong>Data Model:</strong>
+                            The variables include student_name, GWA,
+                            credit_units, failing_count, has_violation,
+                            and academic_standing.
+                        </p>
+
+                        <p>
+                            <strong>Learning:</strong>
+                            I learned how multiple conditions can work
+                            together to determine an outcome and how
+                            decision rules can be organized into
+                            clear categories.
+                        </p>
+                    </article>
+
+
+                    <!-- ARTIFACT 04 -->
+                    <article class="project-card">
+                        <span class="artifact-number">04</span>
+                        <h3>Algorithm Design & Testing</h3>
+
+                        <p>
+                            <strong>Context:</strong>
+                            I developed the pseudocode and flowchart
+                            for evaluating academic standing. Trace
+                            tables were used to check how different
+                            student records affect the final result.
+                        </p>
+
+                        <p><strong>Standard Pseudocode:</strong></p>
+
+                        <pre><code>BEGIN AcademicStandingChecker
+
+INPUT student_name
+INPUT GWA
+INPUT credit_units
+INPUT failing_count
+INPUT has_violation
+
+IF failing_count &gt; 0 OR GWA &gt; 3.00 THEN
+    SET academic_standing =
+        "Disqualified / Non-Graduating"
+ELSE
+    IF has_violation == TRUE THEN
+        SET academic_standing = "Regular Graduation"
+    ELSE IF has_violation == FALSE THEN
+        IF GWA &gt;= 1.00 AND GWA &lt;= 1.20 THEN
+            SET academic_standing = "Summa Cum Laude"
+        ELSE IF GWA &gt;= 1.21 AND GWA &lt;= 1.45 THEN
+            SET academic_standing = "Magna Cum Laude"
+        ELSE IF GWA &gt;= 1.46 AND GWA &lt;= 1.75 THEN
+            SET academic_standing = "Cum Laude"
+        ELSE IF GWA &gt;= 1.76 AND GWA &lt;= 2.00 THEN
+            SET academic_standing = "Academic Distinction"
+        ELSE IF GWA &gt;= 2.01 AND GWA &lt;= 3.00 THEN
+            SET academic_standing = "Regular Graduation"
+        ENDIF
+    ENDIF
+ENDIF
+
+PRINT "Student Name: ", student_name
+PRINT "Academic Evaluation Result: ", academic_standing
+
+END</code></pre>
+
+                        <figure>
+                            <img
+                                src="assets/images/academic-standing-flowchart.png"
+                                alt="Flowchart for the CSPC Academic Standing and Latin Honors Eligibility Checker"
+                            >
+                            <figcaption>
+                                Flowchart showing the academic standing
+                                and honors eligibility decisions.
+                            </figcaption>
+                        </figure>
+
+                        <p>
+                            <strong>Testing:</strong>
+                            The trace tables included a student eligible
+                            for Summa Cum Laude, a student with a
+                            disciplinary infraction, and a student
+                            disqualified because of failing grades.
+                        </p>
+
+                        <p>
+                            <strong>Learning:</strong>
+                            I learned how to use nested conditions
+                            and comparison operators to classify
+                            information and produce different results
+                            based on input.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+
+
+            <!-- PROJECT 3 -->
+            <div class="project-category">
+
+                <h3>Bicol River Telemetered Flood Alert & Siren Escalation</h3>
+
+                <div class="project-grid">
+
+                    <!-- ARTIFACT 05 -->
+                    <article class="project-card">
+                        <span class="artifact-number">05</span>
+                        <h3>Pillar Analysis</h3>
+
+                        <p>
+                            <strong>Context:</strong>
+                            This activity focused on designing a flood
+                            alert system that evaluates hourly water-level
+                            readings and displays the corresponding
+                            alert status.
+                        </p>
+
+                        <p><strong>Decomposition:</strong></p>
+
+                        <ul>
+                            <li>Read water levels for 12 consecutive hourly cycles.</li>
+                            <li>Evaluate readings using different alert thresholds.</li>
+                            <li>Track the highest recorded water level.</li>
+                            <li>Accumulate readings to calculate the average.</li>
+                            <li>Count the hours spent in Critical Status.</li>
+                            <li>Display the final summary of measurements.</li>
+                        </ul>
+
+                        <p>
+                            <strong>Pattern Identification:</strong>
+                            The system uses threshold-based alerts,
+                            peak-value tracking, accumulation and
+                            averaging, and condition-based event counting.
+                        </p>
+
+                        <p>
+                            <strong>Data Model:</strong>
+                            The variables include t, H, peak_water_level,
+                            total_water_level, critical_hours, and
+                            average_water_level.
+                        </p>
+
+                        <p>
+                            <strong>Learning:</strong>
+                            I learned how loops, conditions, counters,
+                            and accumulators can work together to process
+                            repeated data and produce a summary.
+                        </p>
+                    </article>
+
+
+                    <!-- ARTIFACT 06 -->
+                    <article class="project-card">
+                        <span class="artifact-number">06</span>
+                        <h3>Algorithm Design & Testing</h3>
+
+                        <p>
+                            <strong>Context:</strong>
+                            I created a pseudocode and flowchart for a
+                            12-hour flood monitoring system. A trace
+                            table was also used to follow sample hourly
+                            readings and their corresponding alert statuses.
+                        </p>
+
+                        <p><strong>Standard Pseudocode:</strong></p>
+
+                        <pre><code>BEGIN BicolRiverFloodAlertSystem
+
+SET peak_water_level = 0.0
+SET total_water_level = 0.0
+SET critical_hours = 0
+
+FOR t = 1 TO 12 STEP 1
+
+    OUTPUT "Enter water level reading for hour ", t
+    INPUT H
+
+    SET total_water_level = total_water_level + H
+
+    IF H &gt; peak_water_level THEN
+        SET peak_water_level = H
+    ENDIF
+
+    IF H &lt; 3.0 THEN
+        OUTPUT "STATUS: NORMAL (Green Light)"
+    ELSE
+        IF H &gt;= 3.0 AND H &lt; 5.0 THEN
+            OUTPUT "STATUS: ALERT (Yellow Light)"
+            OUTPUT "Action: Log hourly rise rate."
+        ELSE
+            IF H &gt;= 5.0 AND H &lt; 7.0 THEN
+                OUTPUT "STATUS: PRE-EVACUATION (Orange Light)"
+                OUTPUT "Action: Sound pulsed warning siren."
+            ELSE
+                OUTPUT "STATUS: CRITICAL EVACUATION (Red Light)"
+                OUTPUT "Action: Trigger continuous siren."
+                OUTPUT "Action: Send SMS emergency broadcast."
+                SET critical_hours = critical_hours + 1
+            ENDIF
+        ENDIF
+    ENDIF
+
+ENDFOR
+
+SET average_water_level = total_water_level / 12
+
+OUTPUT "Peak Water Level Recorded: ", peak_water_level
+OUTPUT "Average Water Level over 12 Hours: ", average_water_level
+OUTPUT "Total Critical Status Hours: ", critical_hours
+
+END BicolRiverFloodAlertSystem</code></pre>
+
+                        <figure>
+                            <img
+                                src="assets/images/flood-alert-flowchart.png"
+                                alt="Flowchart for the Bicol River Telemetered Flood Alert and Siren Escalation system"
+                            >
+                            <figcaption>
+                                Flowchart showing the 12-hour monitoring
+                                loop and escalating alert levels.
+                            </figcaption>
+                        </figure>
+
+                        <p>
+                            <strong>Testing:</strong>
+                            The trace table demonstrated six sample
+                            hourly readings: 2.5 m, 4.0 m, 6.2 m,
+                            7.5 m, 3.2 m, and 8.0 m. It tracked the
+                            total, peak level, critical hours, and
+                            alert output.
+                        </p>
+
+                        <p>
+                            <strong>Learning:</strong>
+                            I learned how to apply repetition,
+                            conditional statements, and running
+                            calculations to a monitoring problem
+                            with changing input values.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+
         </section>
 
-        <!-- CATEGORY TWO -->
-        <section>
+
+        <!-- SECTION 02: SYSTEMS AND CLI -->
+        <section id="systems-cli">
+
             <p class="eyebrow">CATEGORY 02</p>
-            <h2>Systems & Programming</h2>
+            <h2>Systems & Command-Line Interface</h2>
+
+            <p>
+                This section presents my understanding of computer
+                systems, hardware, data representation, and
+                command-line interfaces based on the lessons
+                and assigned readings.
+            </p>
 
             <div class="project-grid">
 
+                <!-- ARTIFACT 07 -->
                 <article class="project-card">
-                    <span class="artifact-number">03</span>
-                    <h3>My Flowchart</h3>
-
-                    <figure>
-                        <img
-                            src="assets/images/my-flowchart.webp"
-                            alt="Flowchart illustrating the steps of my algorithm"
-                        >
-                        <figcaption>
-                            [Describe what your flowchart represents.]
-                        </figcaption>
-                    </figure>
+                    <span class="artifact-number">07</span>
+                    <h3>Computer Systems and Hardware</h3>
 
                     <p>
-                        <strong>Context:</strong>
-                        [Explain the activity and its requirements.]
+                        <strong>Learning Context:</strong>
+                        Through the assigned readings, I learned
+                        about computer systems and the different
+                        hardware components that work together
+                        to process information.
                     </p>
 
                     <p>
-                        <strong>Learning:</strong>
-                        [Describe what you learned.]
+                        <strong>Key Concepts:</strong>
+                        The lessons introduced the functions of
+                        the CPU, memory, storage devices, and
+                        input and output devices. Each component
+                        has a specific role in the operation
+                        of a computer.
+                    </p>
+
+                    <p>
+                        <strong>Key Takeaway:</strong>
+                        I learned that a computer system depends
+                        on different hardware components working
+                        together to perform tasks and process data.
+                    </p>
+
+                    <p>
+                        <strong>Further Learning:</strong>
+                        I would like to understand more about
+                        how these components interact and how
+                        they affect computer performance.
                     </p>
                 </article>
 
-                <article class="project-card">
-                    <span class="artifact-number">04</span>
-                    <h3>My Pseudocode</h3>
 
-                    <pre><code>
-START
-    [Insert your pseudocode here]
-END
-                    </code></pre>
+                <!-- ARTIFACT 08 -->
+                <article class="project-card">
+                    <span class="artifact-number">08</span>
+                    <h3>Data Representation and Command-Line Interfaces</h3>
 
                     <p>
-                        <strong>Context:</strong>
-                        [Explain what the algorithm does.]
+                        <strong>Learning Context:</strong>
+                        Through the assigned readings, I was
+                        introduced to how computers represent
+                        information and how users can interact
+                        with computers through command-line interfaces.
                     </p>
 
                     <p>
-                        <strong>Learning:</strong>
-                        [Describe what you learned.]
+                        <strong>Key Concepts:</strong>
+                        Computers use binary digits, or 0s and 1s,
+                        to represent and process information.
+                        A command-line interface (CLI) allows
+                        users to interact with a computer by
+                        entering text-based commands.
+                    </p>
+
+                    <p>
+                        <strong>Key Takeaway:</strong>
+                        I learned that digital information is
+                        represented in a format computers can
+                        understand, while CLI provides another
+                        way to navigate and manage a computer.
+                    </p>
+
+                    <p>
+                        <strong>Further Learning:</strong>
+                        I would like to explore basic terminal
+                        commands and practice converting numbers
+                        into different forms of digital representation.
                     </p>
                 </article>
 
             </div>
         </section>
 
-        <!-- CATEGORY THREE -->
-        <section>
+
+        <!-- SECTION 03: NETWORKING AND SECURITY -->
+        <section id="networking-security">
+
             <p class="eyebrow">CATEGORY 03</p>
-            <h2>Digital Skills & Applications</h2>
+            <h2>Networking & Cybersecurity</h2>
+
+            <p>
+                This section presents the concepts I learned
+                through the assigned readings about computer
+                networking, cybersecurity, and the importance
+                of protecting digital information.
+            </p>
 
             <div class="project-grid">
 
+                <!-- ARTIFACT 09 -->
                 <article class="project-card">
-                    <span class="artifact-number">05</span>
-                    <h3>[Artifact Title]</h3>
+                    <span class="artifact-number">09</span>
+                    <h3>Introduction to Computer Networking</h3>
+
                     <p>
-                        <strong>Context:</strong>
-                        [Explain the activity and its requirements.]
+                        <strong>Learning Context:</strong>
+                        Through the assigned readings, I learned
+                        about computer networking and how connected
+                        devices communicate and share information.
                     </p>
+
                     <p>
-                        <strong>Learning:</strong>
-                        [Describe what you learned.]
+                        <strong>Key Concepts:</strong>
+                        Computer networks allow devices to exchange
+                        information and share resources through
+                        wired or wireless connections. Examples
+                        include local area networks (LAN) and
+                        wireless networks (Wi-Fi).
+                    </p>
+
+                    <p>
+                        <strong>Key Takeaway:</strong>
+                        I learned that networking plays an
+                        important role in connecting devices
+                        and allowing people to communicate
+                        and access shared information.
+                    </p>
+
+                    <p>
+                        <strong>Further Learning:</strong>
+                        I would like to understand more about
+                        IP addresses, network connections, and
+                        how devices communicate over the internet.
                     </p>
                 </article>
 
+
+                <!-- ARTIFACT 10 -->
                 <article class="project-card">
-                    <span class="artifact-number">06</span>
-                    <h3>[Artifact Title]</h3>
+                    <span class="artifact-number">10</span>
+                    <h3>Introduction to Cybersecurity</h3>
+
                     <p>
-                        <strong>Context:</strong>
-                        [Explain the activity and its requirements.]
+                        <strong>Learning Context:</strong>
+                        Through the assigned readings, I was
+                        introduced to cybersecurity and its
+                        importance in protecting computers,
+                        networks, and digital information.
                     </p>
+
                     <p>
-                        <strong>Learning:</strong>
-                        [Describe what you learned.]
+                        <strong>Key Concepts:</strong>
+                        Cybersecurity involves protecting
+                        digital systems and information from
+                        unauthorized access, misuse, and
+                        online threats. It also includes
+                        practices such as using strong passwords,
+                        recognizing suspicious links, and
+                        keeping personal information private.
+                    </p>
+
+                    <p>
+                        <strong>Key Takeaway:</strong>
+                        I learned that cybersecurity is important
+                        in maintaining the safety and privacy
+                        of information, especially when using
+                        online platforms.
+                    </p>
+
+                    <p>
+                        <strong>Further Learning:</strong>
+                        I would like to learn more about
+                        digital privacy, common online threats,
+                        and responsible internet use.
                     </p>
                 </article>
 
@@ -170,6 +666,7 @@ END
         </section>
 
     </main>
+
 
     <footer>
         <p>&copy; 2026 My E-Portfolio. All rights reserved.</p>

@@ -874,3 +874,22 @@ select:focus-visible {
     z-index: 1000;
 }
 
+.center-heading {
+    text-align: center;
+}
+
+/* Skills Section Alignment */
+.skills-section > h2,
+.skills-section > .eyebrow {
+    text-align: center;
+}
+
+.skills-section .center-heading {
+    text-align: center;
+}
+
+.skills-section .feature-card ul {
+    list-style-position: inside;
+    padding: 0;
+    text-align: center;
+}
