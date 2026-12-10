@@ -893,3 +893,11 @@ select:focus-visible {
     padding: 0;
     text-align: center;
 }
+
+/* Center the Disaster Management card */
+.center-card {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: 100%;
+    max-width: 640px;
+}
