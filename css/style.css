@@ -921,3 +921,25 @@ select:focus-visible {
         transform: none;
     }
 }
+
+/* BACK TO TOP BUTTON */
+
+.back-to-top {
+    display: block;
+    width: fit-content;
+    margin: 25px auto;
+    padding: 10px 22px;
+    background-color: var(--lavender);
+    color: var(--green);
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 25px;
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.back-to-top:hover,
+.back-to-top:focus {
+    background-color: var(--pink);
+    transform: translateY(-3px);
+}
