@@ -543,7 +543,6 @@ footer p {
     }
 }
 
-
 /* =================================
    16. ABOUT PAGE
 ================================= */
@@ -559,25 +558,22 @@ footer p {
     gap: 40px;
 }
 
-.about-decoration {
-    background-color: var(--lavender);
-    min-height: 220px;
-    border-radius: 50% 50% 45% 45%;
+/* About Profile Photo */
+
+.about-photo {
     display: flex;
-    flex-direction: column;
     justify-content: center;
     align-items: center;
-    color: var(--green);
 }
 
-.about-decoration span {
-    font-size: 75px;
-}
-
-.about-decoration p {
-    font-size: 12px;
-    letter-spacing: 2px;
-    font-weight: bold;
+.about-photo img {
+    width: 100%;
+    max-width: 320px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 10px solid var(--lavender);
+    box-shadow: 0 5px 18px rgba(18, 59, 28, 0.10);
 }
 
 @media (max-width: 700px) {
@@ -586,11 +582,10 @@ footer p {
         grid-template-columns: 1fr;
     }
 
-    .about-decoration {
-        min-height: 180px;
+    .about-photo {
+        margin-top: 20px;
     }
 }
-
 
 /* =================================
    17. PROJECTS PAGE
