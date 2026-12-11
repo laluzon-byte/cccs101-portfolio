@@ -23,7 +23,7 @@
             <a href="index.html">Home</a>
             <a href="about.html">About</a>
             <a href="projects.html">Projects</a>
-            <a href="domains.html" aria-current="page">Domains</a>
+            <a href="domains.html" class="active" aria-current="page">Domains</a>
             <a href="reflections.html">Reflections</a>
             <a href="contact.html">Contact</a>
         </nav>
@@ -44,7 +44,7 @@
 
 
         <!-- COMPUTING ACROSS DIFFERENT FIELDS -->
-        <section class="content-section">
+        <section id="applied-fields" class="content-section">
 
             <h2>Computing Across Different Fields</h2>
 
@@ -64,6 +64,7 @@
                     <h3>Healthcare</h3>
 
                     <p>
+                        <strong>What computing does:</strong>
                         Computers and digital systems help healthcare
                         professionals manage patient information,
                         monitor health conditions, and coordinate
@@ -82,7 +83,7 @@
                     </p>
 
                     <p>
-                        <strong>Impact:</strong>
+                        <strong>Why it matters here:</strong>
                         Digital health tools can improve access
                         to healthcare, support communication
                         between providers, and help organize
@@ -97,6 +98,7 @@
                     <h3>Education</h3>
 
                     <p>
+                        <strong>What computing does:</strong>
                         Computing supports teaching and learning
                         through digital classrooms, online learning
                         platforms, educational applications, and
@@ -115,7 +117,7 @@
                     </p>
 
                     <p>
-                        <strong>Impact:</strong>
+                        <strong>Why it matters here:</strong>
                         Digital learning tools provide additional
                         ways to access educational materials
                         and develop digital skills. However,
@@ -131,6 +133,7 @@
                     <h3>Disaster Management</h3>
 
                     <p>
+                        <strong>What computing does:</strong>
                         Computing helps disaster management agencies
                         monitor weather conditions, collect
                         environmental information, prepare forecasts,
@@ -148,7 +151,7 @@
                     </p>
 
                     <p>
-                        <strong>Impact:</strong>
+                        <strong>Why it matters here:</strong>
                         Timely information can help communities
                         prepare for possible flooding and make
                         informed safety decisions.
@@ -160,7 +163,7 @@
 
 
         <!-- EMERGING TECHNOLOGY -->
-        <section class="content-section">
+        <section id="emerging-tech" class="content-section">
 
             <h2>Emerging Technology</h2>
 
@@ -169,15 +172,13 @@
                 <h3>Artificial Intelligence (AI)</h3>
 
                 <p>
-                    <strong>What is it?</strong>
-                    Artificial Intelligence is a technology that
-                    allows computer systems to perform tasks
-                    that commonly require human intelligence,
-                    such as recognizing patterns, processing
-                    information, generating content, and
-                    assisting with decision-making. Generative
-                    AI can also create text, images, and other
-                    forms of content based on user instructions.
+                    Artificial Intelligence is a technology that allows
+                    computer systems to perform tasks that commonly
+                    require human intelligence. These tasks include
+                    recognizing patterns, processing information,
+                    and assisting with decisions. Generative AI can
+                    also create text, images, and other content based
+                    on user instructions.
                 </p>
 
                 <p>
@@ -186,8 +187,6 @@
                     understand difficult topics, providing
                     additional explanations, and assisting
                     teachers in preparing learning materials.
-                    It can also help people process information
-                    and complete certain tasks more efficiently.
                 </p>
 
                 <p>
@@ -196,9 +195,6 @@
                     information. It also raises concerns about
                     personal data privacy, unfair results,
                     and unequal access to technology.
-                    Users should check AI-generated information
-                    and avoid depending on it without proper
-                    judgment.
                 </p>
 
                 <p>
@@ -211,11 +207,82 @@
                 </p>
 
             </article>
+
+            <!-- AI BENEFITS AND RISKS TABLE -->
+            <h3>Benefits and Risks of Artificial Intelligence</h3>
+
+            <div
+                class="table-container"
+                tabindex="0"
+                role="region"
+                aria-labelledby="ai-table-caption"
+            >
+
+                <table>
+
+                    <caption id="ai-table-caption">
+                        Potential benefits and risks of using Artificial Intelligence
+                    </caption>
+
+                    <thead>
+                        <tr>
+                            <th scope="col">Aspect</th>
+                            <th scope="col">Description</th>
+                            <th scope="col">Example</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <th scope="row">Benefit</th>
+                            <td>
+                                AI can help users process information
+                                and understand difficult topics.
+                            </td>
+                            <td>
+                                Students can use AI explanations
+                                as additional learning support.
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Risk</th>
+                            <td>
+                                AI may produce inaccurate information
+                                or unreliable answers.
+                            </td>
+                            <td>
+                                Users may misunderstand a topic
+                                if they accept an AI answer
+                                without checking it.
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Risk</th>
+                            <td>
+                                AI tools may raise concerns about
+                                personal information and privacy.
+                            </td>
+                            <td>
+                                Users may share sensitive details
+                                with AI services without
+                                understanding how the data is handled.
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
         </section>
 
 
         <!-- COMMUNITY TECHNOLOGY NEED -->
-        <section class="content-section">
+        <section id="local-needs" class="content-section">
 
             <h2>A Technology Need in Our Community</h2>
 
@@ -224,7 +291,7 @@
                 <h3>Improving Community Flood Information and Early Warnings</h3>
 
                 <p>
-                    <strong>The Problem:</strong>
+                    <strong>The need:</strong>
                     Communities in the Bicol Region may experience
                     heavy rainfall and flooding during severe
                     weather conditions. During these situations,
@@ -239,7 +306,17 @@
                 </p>
 
                 <p>
-                    <strong>Proposed Solution:</strong>
+                    <strong>Who is affected:</strong>
+                    Residents in flood-prone communities,
+                    families living near rivers, students,
+                    commuters, and local community workers
+                    may be affected when flooding occurs.
+                    They need reliable information to help
+                    them prepare and make informed decisions.
+                </p>
+
+                <p>
+                    <strong>A computing solution:</strong>
                     A mobile-friendly community flood information
                     system could help organize official weather
                     advisories, flood updates, safety reminders,
@@ -251,164 +328,101 @@
                 </p>
 
                 <p>
-                    <strong>Expected Impact:</strong>
-                    This system could make important information
-                    easier to find, improve communication between
-                    local authorities and residents, and help
-                    families prepare for possible flooding.
-                    It should complement official government
-                    warnings rather than replace them.
+                    <strong>A risk to manage:</strong>
+                    Outdated or incorrect information could
+                    confuse residents during emergencies.
+                    The system would need regular updates,
+                    verified information from authorized
+                    personnel, and clear reminders to follow
+                    official government warnings. It should
+                    also consider residents who have limited
+                    internet access.
                 </p>
 
             </article>
         </section>
 
 
-        <!-- TECHNOLOGY COMPARISON -->
+        <!-- REFERENCES -->
         <section class="content-section">
 
-            <h2>Technology Comparison</h2>
+            <h2>References</h2>
 
-            <p>
-                The table below summarizes examples of computing
-                applications and their purposes in different fields.
-            </p>
+            <ul class="reference-list">
 
-            <div class="table-container">
+                <li>
+                    World Health Organization. (n.d.).
+                    <em>Digital health.</em>
+                    <a
+                        href="https://www.who.int/health-topics/digital-health/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        https://www.who.int/health-topics/digital-health/
+                    </a>
+                </li>
 
-                <table>
+                <li>
+                    UNESCO. (2023).
+                    <em>
+                        Global education monitoring report 2023:
+                        Technology in education: A tool on whose terms?
+                    </em>
+                    <a
+                        href="https://www.unesco.org/gem-report/en/publication/technology"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        https://www.unesco.org/gem-report/en/publication/technology
+                    </a>
+                </li>
 
-                    <caption>
-                        Examples of computing applications in different fields
-                    </caption>
+                <li>
+                    UNESCO. (2025, September 4).
+                    <em>AI and education: Protecting the rights of learners.</em>
+                    <a
+                        href="https://www.unesco.org/en/articles/ai-and-education-protecting-rights-learners"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        https://www.unesco.org/en/articles/ai-and-education-protecting-rights-learners
+                    </a>
+                </li>
 
-                    <thead>
-                        <tr>
-                            <th scope="col">Field</th>
-                            <th scope="col">Technology</th>
-                            <th scope="col">Purpose</th>
-                        </tr>
-                    </thead>
+                <li>
+                    Philippine Atmospheric, Geophysical and Astronomical
+                    Services Administration. (n.d.).
+                    <em>Flood information.</em>
+                    <a
+                        href="https://pagasa.dost.gov.ph/flood"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        https://pagasa.dost.gov.ph/flood
+                    </a>
+                </li>
 
-                    <tbody>
+                <li>
+                    Philippine Atmospheric, Geophysical and Astronomical
+                    Services Administration. (n.d.).
+                    <em>Floods: Learning tools.</em>
+                    <a
+                        href="https://pagasa.dost.gov.ph/learning-tools/floods"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        https://pagasa.dost.gov.ph/learning-tools/floods
+                    </a>
+                </li>
 
-                        <tr>
-                            <th scope="row">Healthcare</th>
-                            <td>Electronic Health Records</td>
-                            <td>
-                                Stores and organizes patient
-                                information digitally.
-                            </td>
-                        </tr>
+            </ul>
 
-                        <tr>
-                            <th scope="row">Education</th>
-                            <td>Learning Management Systems</td>
-                            <td>
-                                Provides online lessons,
-                                activities, and assignment
-                                management.
-                            </td>
-                        </tr>
-
-                        <tr>
-                            <th scope="row">Disaster Management</th>
-                            <td>Flood Monitoring and Warning Systems</td>
-                            <td>
-                                Monitors water conditions
-                                and helps communicate
-                                flood-related warnings.
-                            </td>
-                        </tr>
-
-                    </tbody>
-
-                </table>
-
-            </div>
         </section>
 
-
-
-<!-- REFERENCES -->
-<section class="content-section">
-
-    <h2>References</h2>
-
-    <ul class="reference-list">
-
-        <li>
-            World Health Organization. (n.d.).
-            <em>Digital health.</em>
-            <a
-                href="https://www.who.int/health-topics/digital-health/"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
-                https://www.who.int/health-topics/digital-health/
-            </a>
-        </li>
-
-        <li>
-            UNESCO. (2023).
-            <em>
-                Global education monitoring report 2023:
-                Technology in education: A tool on whose terms?
-            </em>
-            <a
-                href="https://www.unesco.org/gem-report/en/publication/technology"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
-                https://www.unesco.org/gem-report/en/publication/technology
-            </a>
-        </li>
-
-        <li>
-            UNESCO. (2025, September 4).
-            <em>AI and education: Protecting the rights of learners.</em>
-            <a
-                href="https://www.unesco.org/en/articles/ai-and-education-protecting-rights-learners"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
-                https://www.unesco.org/en/articles/ai-and-education-protecting-rights-learners
-            </a>
-        </li>
-
-        <li>
-            Philippine Atmospheric, Geophysical and Astronomical
-            Services Administration. (n.d.).
-            <em>Flood information.</em>
-            <a
-                href="https://pagasa.dost.gov.ph/flood"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
-                https://pagasa.dost.gov.ph/flood
-            </a>
-        </li>
-
-        <li>
-            Philippine Atmospheric, Geophysical and Astronomical
-            Services Administration. (n.d.).
-            <em>Floods: Learning tools.</em>
-            <a
-                href="https://pagasa.dost.gov.ph/learning-tools/floods"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
-                https://pagasa.dost.gov.ph/learning-tools/floods
-            </a>
-        </li>
-
-    </ul>
-
-</section>
-
-
     </main>
+
     <a href="#top" class="back-to-top">Back to Top ↑</a>
+
     <footer>
         <p>&copy; 2026 My E-Portfolio. Created by Lara Luzon.</p>
     </footer>

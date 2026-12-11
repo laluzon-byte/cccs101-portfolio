@@ -1,4 +1,3 @@
-
 /* =================================
    1. COLOR PALETTE
 ================================= */
@@ -32,6 +31,7 @@ body {
     background-color: var(--cream);
     color: var(--text);
     line-height: 1.7;
+    overflow-wrap: break-word;
 }
 
 h1, h2, h3, h4 {
@@ -56,6 +56,11 @@ h4 {
 
 p {
     margin-bottom: 12px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
 }
 
 /* =================================
@@ -147,25 +152,49 @@ p {
    4. HERO SECTION
 ================================= */
 
-main > section:first-child {
+.home-hero {
     background-color: var(--pink);
     padding: 90px 10%;
     border-radius: 0 0 100px 15px;
 }
 
-main > section:first-child p:first-child {
+.home-hero .eyebrow {
     color: var(--green);
     font-size: 13px;
     letter-spacing: 3px;
     font-weight: bold;
 }
 
-main > section:first-child h1 {
+.home-hero h1 {
+    font-size: 58px;
+    margin: 15px 0;
+}
+
+.home-hero p {
+    max-width: 650px;
+    font-size: 17px;
+}
+
+.page-hero {
+    background-color: var(--pink);
+    padding: 90px 10%;
+    min-height: 300px;
+    border-radius: 0 0 100px 15px;
+}
+
+.page-hero .eyebrow {
+    color: var(--green);
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.page-hero h1 {
     font-size: 52px;
     margin: 15px 0;
 }
 
-main > section:first-child p {
+.page-hero p {
     max-width: 650px;
     font-size: 17px;
 }
@@ -231,7 +260,7 @@ figure img {
 
 figcaption {
     font-size: 14px;
-    color: #647267;
+    color: #526357;
     margin-top: 8px;
 }
 
@@ -295,6 +324,7 @@ pre {
     padding: 20px;
     border-radius: 12px;
     overflow-x: auto;
+    max-width: 100%;
     margin: 15px 0;
 }
 
@@ -311,7 +341,7 @@ a {
     color: var(--green);
 }
 
-main > section:first-child a {
+.home-hero a {
     display: inline-block;
     margin-top: 20px;
     padding: 12px 25px;
@@ -321,8 +351,8 @@ main > section:first-child a {
     border-radius: 30px;
 }
 
-main > section:first-child a:hover,
-main > section:first-child a:focus {
+.home-hero a:hover,
+.home-hero a:focus {
     background-color: #285333;
 }
 
@@ -366,12 +396,14 @@ footer p {
 
 @media (max-width: 600px) {
 
-    main > section:first-child {
+    .home-hero,
+    .page-hero {
         padding: 65px 7%;
         border-radius: 0 0 60px 10px;
     }
 
-    main > section:first-child h1 {
+    .home-hero h1,
+    .page-hero h1 {
         font-size: 36px;
     }
 
@@ -507,7 +539,7 @@ footer p {
 }
 
 .feature-card span {
-    color: #9B819D;
+    color: #765D79;
     font-size: 14px;
     font-weight: bold;
 }
@@ -552,10 +584,6 @@ footer p {
 /* =================================
    15. ABOUT PAGE
 ================================= */
-
-.page-hero {
-    min-height: 300px;
-}
 
 .about-content {
     display: flex;
@@ -673,6 +701,11 @@ footer p {
 
 .table-container th {
     background-color: var(--sage);
+}
+
+.table-container:focus-visible {
+    outline: 3px solid #A66B86;
+    outline-offset: 4px;
 }
 
 .reference-list {
@@ -862,7 +895,8 @@ select:focus-visible {
    22. CARD HOVER ANIMATION
 ================================= */
 
-.feature-card:hover {
+.feature-card:hover,
+.feature-card:focus-within {
     transform: scale(1.04);
     box-shadow: 0 12px 25px rgba(18, 59, 28, 0.12);
 }
@@ -963,7 +997,7 @@ select:focus-visible {
 .form-note {
     margin-top: 18px;
     font-size: 13px;
-    color: #666;
+    color: #526357;
 }
 
 @media (max-width: 600px) {
@@ -974,7 +1008,19 @@ select:focus-visible {
 }
 
 /* =================================
-   25. REDUCED MOTION ACCESSIBILITY
+   25. SMALL SCREEN OVERFLOW PROTECTION
+================================= */
+
+.contact-container > *,
+.feature-grid > *,
+.project-grid > *,
+.domain-grid > *,
+.commitment-grid > * {
+    min-width: 0;
+}
+
+/* =================================
+   26. REDUCED MOTION ACCESSIBILITY
 ================================= */
 
 @media (prefers-reduced-motion: reduce) {
@@ -992,6 +1038,7 @@ select:focus-visible {
     }
 
     .feature-card:hover,
+    .feature-card:focus-within,
     .back-to-top:hover,
     .back-to-top:focus,
     .contact-submit:hover {
